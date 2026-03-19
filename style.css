@@ -1,0 +1,92 @@
+body {
+  
+  display: flex; 
+ 
+  justify-content: center; 
+
+  align-items: center; 
+  
+  min-height: 100vh; 
+
+  background-color:hsl(216, 12%, 8%) 
+}
+
+.two-card {
+  display: none; 
+   flex-direction: column; 
+  align-items: center;    
+    text-align: center;     
+}
+
+
+
+.one-card, .two-card {
+  background-color: hsl(213, 19%, 18%);
+  max-width: 400px; 
+  
+  
+  border-radius: 20px; 
+  
+  
+  padding: 30px; 
+}
+h2 {
+
+  color: white; 
+  font-family: sans-serif;
+}
+
+
+p {
+  color: hsl(217, 12%, 63%); 
+  font-family: sans-serif;
+  line-height: 1.5; 
+}
+
+
+.numbers {
+ 
+  display: flex; 
+  justify-content: space-between; 
+  margin-top: 25px;
+  margin-bottom: 25px;
+}
+
+
+.numbers button {
+  width: 50px;
+  height: 50px;
+  
+  
+  border-radius: 50%; 
+  
+  background-color: hsl(213, 19%, 25%);
+  color: hsl(217, 12%, 63%);
+  border: none; 
+  font-weight: 700; 
+  cursor: pointer; 
+  transition: 0.3s; 
+}
+.submit-btn {
+  
+  width: 100%; 
+  
+  background-color: hsl(25, 97%, 53%); 
+  color: white;
+  border: none;
+  padding: 15px;
+  border-radius: 30px;
+  text-transform: uppercase;
+  letter-spacing: 2px;   font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.numbers button:hover { 
+  background-color: hsl(25, 97%, 53%); 
+  color: white; 
+}
+
+.submit-btn:hover { 
+  background-color: white;
+  color: hsl(25, 97%, 53%);
+}
